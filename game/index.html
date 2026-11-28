@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #141830;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    display: block;
+    /* The canvas is 1280x480, so its aspect is 8:3: keep it undistorted. */
+    width: min(100vw, 266.67vh);
+    height: min(100vh, 37.5vw);
+    cursor: grab;
+    touch-action: none;
+  }
+  canvas:active { cursor: grabbing; }
+</style>
+</head>
+<body>
+<canvas id="sky" width="1280" height="480" aria-label="Lullock: a slow ring of fireflies under a night sky. Drag the ring or use the arrow keys to settle the three shapes."></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
